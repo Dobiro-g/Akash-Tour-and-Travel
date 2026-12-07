@@ -1,0 +1,769 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Akash Travel — Discover Ethiopia. Experience Adventure.</title>
+    <meta
+      name="description"
+      content="Akash Travel is an Ethiopian adventure tourism company offering guided mountain treks, cultural heritage journeys, and group trips across Ethiopia."
+    />
+    <meta property="og:title" content="Akash Travel — Discover Ethiopia. Experience Adventure." />
+    <meta
+      property="og:description"
+      content="Explore breathtaking landscapes, discover ancient cultures, and experience unforgettable adventures with Akash Travel."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Outfit:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" type="image/jpeg" href="assets/aistudio/Akash_logo_e54caa6b.jpg" />
+    <link rel="stylesheet" href="css/style.css" />
+    <script defer src="js/events.js"></script>
+    <script defer src="js/main.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="index.html" class="brand-wordmark">
+          <img src="assets/aistudio/Akash_logo_e54caa6b.jpg" alt="" class="brand-logo-img" />
+          <span>AKASH TRAVEL</span>
+        </a>
+
+        <nav class="primary-nav" aria-label="Main Navigation">
+          <a href="index.html" class="nav-link is-active">Home</a>
+          <a href="destinations.html" class="nav-link">Destinations</a>
+          <a href="events.html" class="nav-link">Upcoming Trips</a>
+          <a href="gallery.html" class="nav-link">Gallery</a>
+          <a href="about.html" class="nav-link">About</a>
+          <a href="contact.html" class="nav-link">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <a
+            href="https://www.instagram.com/akash.travel"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="header-social-link"
+            aria-label="Follow Akash Travel on Instagram"
+          >
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+            </svg>
+          </a>
+          <a
+            href="https://www.tiktok.com/@akash_adventures"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="header-social-link"
+            aria-label="Follow Akash Travel on TikTok"
+          >
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5" />
+            </svg>
+          </a>
+          <button
+            type="button"
+            class="btn btn-primary btn-sm header-cta-desktop"
+            data-book-trip
+            data-event-id="evt-doho-awash-dec"
+          >
+            Book a Trip
+          </button>
+          <button
+            type="button"
+            id="mobile-menu-toggle"
+            class="mobile-menu-toggle"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+            aria-controls="mobile-drawer"
+          >
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <line x1="3" y1="6" x2="21" y2="6" />
+              <line x1="3" y1="12" x2="21" y2="12" />
+              <line x1="3" y1="18" x2="21" y2="18" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div id="mobile-drawer" class="mobile-drawer">
+        <div class="mobile-nav-list">
+          <a href="index.html" class="mobile-nav-link is-active">Home</a>
+          <a href="destinations.html" class="mobile-nav-link">Destinations</a>
+          <a href="events.html" class="mobile-nav-link">Upcoming Trips</a>
+          <a href="gallery.html" class="mobile-nav-link">Gallery</a>
+          <a href="about.html" class="mobile-nav-link">About</a>
+          <a href="contact.html" class="mobile-nav-link">Contact</a>
+        </div>
+        <div class="mobile-drawer-footer">
+          <button
+            type="button"
+            class="btn btn-primary btn-sm"
+            data-book-trip
+            data-event-id="evt-doho-awash-dec"
+          >
+            Book a Trip
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero Section -->
+      <section class="hero">
+        <div class="hero-media image-frame" data-fallback="Simien Mountains Sunrise — Ethiopia">
+          <img
+            src="src/assets/images/hero_simien_mountains_1795945449798.jpg"
+            alt="Golden sunrise over the jagged peaks of Ethiopia's Simien Mountains"
+            referrerpolicy="no-referrer"
+          />
+        </div>
+        <div class="hero-scrim" aria-hidden="true"></div>
+        <div class="container hero-content">
+          <span class="hero-kicker">Akash Travel · Ethiopian Adventure Specialists</span>
+          <h1 class="hero-title">Discover Ethiopia, One Adventure at a Time.</h1>
+          <p class="hero-subtitle">
+            Explore breathtaking landscapes, discover ancient cultures, and experience unforgettable adventures with Akash Travel.
+          </p>
+          <div class="hero-actions">
+            <a href="destinations.html" class="btn btn-primary">Explore Destinations</a>
+            <a href="events.html" class="btn btn-outline-light">Upcoming Trips</a>
+          </div>
+          <div class="hero-booking-bar">
+            <span>Instant booking &amp; group seat inquiries:</span>
+            <div class="hero-direct-links">
+              <a
+                href="https://wa.me/251717213487?text=Hello%20Akash%20Travel!%20I%20would%20like%20to%20inquire%20about%20upcoming%20Ethiopian%20adventures."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="hero-direct-link"
+              >
+                WhatsApp +251 71 721 3487
+              </a>
+              <a
+                href="https://t.me/+251717213487"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="hero-direct-link"
+              >
+                Telegram +251 71 721 3487
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Featured Destinations -->
+      <section class="section-pad">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <span class="section-kicker">Featured Destinations</span>
+              <h2 class="section-title">Iconic Landscapes Across Ethiopia</h2>
+              <p class="section-lead">
+                From 4,000-meter volcanic peaks and rock-hewn sanctuaries to geothermal salt plains and serene crater lakes.
+              </p>
+            </div>
+            <a href="destinations.html" class="btn btn-outline">View All 8 Destinations</a>
+          </div>
+
+          <div class="grid-4">
+            <article class="card reveal">
+              <div class="image-frame card-media is-poster" data-fallback="Doho Lodge Awash Park">
+                <img
+                  src="assets/aistudio/photo_2026-12-07_01-07-06_a03d357b.jpg"
+                  alt="Trip to Doho Lodge Awash Park — hot springs, waterfall gorge, and savannah plains"
+                  referrerpolicy="no-referrer"
+                  loading="lazy"
+                />
+              </div>
+              <div class="card-body">
+                <div class="meta-line">
+                  <span>Awash National Park</span>
+                  <span aria-hidden="true">·</span>
+                  <span>2–5 Days</span>
+                </div>
+                <h3 class="card-title">Doho Lodge Awash Park</h3>
+                <p class="card-desc">
+                  Natural geothermal hot springs, Awash Falls gorge views, and savannah wildlife drives at Doho Lodge.
+                </p>
+                <div class="card-actions">
+                  <button
+                    type="button"
+                    class="btn btn-primary btn-sm"
+                    data-book-trip
+                    data-event-id="evt-doho-awash-dec"
+                    data-destination="Doho Lodge Awash Park"
+                    data-event="Doho Lodge Awash Park"
+                  >
+                    Book Upcoming Trip
+                  </button>
+                  <a href="destinations.html" class="btn btn-outline btn-sm">Explore</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="card reveal">
+              <div class="image-frame card-media" data-fallback="Lalibela Rock-Hewn Churches">
+                <img
+                  src="src/assets/images/dest_lalibela_churches_1795945450704.jpg"
+                  alt="Monolithic rock-hewn church of Bete Giyorgis in Lalibela"
+                  referrerpolicy="no-referrer"
+                  loading="lazy"
+                />
+              </div>
+              <div class="card-body">
+                <div class="meta-line">
+                  <span>Lasta Mountains</span>
+                  <span aria-hidden="true">·</span>
+                  <span>3–4 Days</span>
+                </div>
+                <h3 class="card-title">Lalibela</h3>
+                <p class="card-desc">
+                  Walk among 12th-century monolithic churches carved straight into living volcanic stone.
+                </p>
+                <div class="card-actions">
+                  <button
+                    type="button"
+                    class="btn btn-primary btn-sm"
+                    data-book-trip
+                    data-event-id="evt-lalibela-genna"
+                    data-destination="Lalibela"
+                    data-event="Lalibela Heritage &amp; Highlands Tour"
+                  >
+                    Book Upcoming Trip
+                  </button>
+                  <a href="destinations.html" class="btn btn-outline btn-sm">Explore</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="card reveal">
+              <div class="image-frame card-media" data-fallback="Danakil Depression">
+                <img
+                  src="src/assets/images/dest_danakil_depression_1795945450413.jpg"
+                  alt="Dallol sulfur formations in the Danakil Depression, Ethiopia"
+                  referrerpolicy="no-referrer"
+                  loading="lazy"
+                />
+              </div>
+              <div class="card-body">
+                <div class="meta-line">
+                  <span>Afar Rift</span>
+                  <span aria-hidden="true">·</span>
+                  <span>3–4 Days</span>
+                </div>
+                <h3 class="card-title">Danakil Depression</h3>
+                <p class="card-desc">
+                  Witness Dallol’s vibrant sulfur pools, vast Lake Asale salt plains, and Erta Ale volcano.
+                </p>
+                <div class="card-actions">
+                  <button
+                    type="button"
+                    class="btn btn-primary btn-sm"
+                    data-book-trip
+                    data-event-id="evt-danakil-newyear"
+                    data-destination="Danakil Depression"
+                    data-event="Danakil &amp; Erta Ale Lava Expedition"
+                  >
+                    Book Upcoming Trip
+                  </button>
+                  <a href="destinations.html" class="btn btn-outline btn-sm">Explore</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="card reveal">
+              <div class="image-frame card-media" data-fallback="Wenchi Crater Lake">
+                <img
+                  src="src/assets/images/dest_wenchi_crater_1795945451108.jpg"
+                  alt="Emerald waters and wooden canoes at Wenchi Crater Lake"
+                  referrerpolicy="no-referrer"
+                  loading="lazy"
+                />
+              </div>
+              <div class="card-body">
+                <div class="meta-line">
+                  <span>Central Highlands</span>
+                  <span aria-hidden="true">·</span>
+                  <span>1–2 Days</span>
+                </div>
+                <h3 class="card-title">Wenchi Crater Lake</h3>
+                <p class="card-desc">
+                  Hike down to a tranquil volcanic lake for canoe crossings, hot springs, and horseback trails.
+                </p>
+                <div class="card-actions">
+                  <button
+                    type="button"
+                    class="btn btn-primary btn-sm"
+                    data-book-trip
+                    data-event-id="evt-wenchi-weekend"
+                    data-destination="Wenchi Crater Lake"
+                    data-event="Wenchi Crater Lake Weekend Escape"
+                  >
+                    Book Upcoming Trip
+                  </button>
+                  <a href="destinations.html" class="btn btn-outline btn-sm">Explore</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Upcoming Travel Events -->
+      <section class="section-pad section-subtle">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <span class="section-kicker">Upcoming Group Departures</span>
+              <h2 class="section-title">Join Our Next Ethiopian Expeditions</h2>
+              <p class="section-lead">
+                Small-group trips with fixed departure dates, local mountain &amp; cultural guides, and instant WhatsApp or Telegram seat reservations.
+              </p>
+            </div>
+            <a href="events.html" class="btn btn-forest">See All Upcoming Trips</a>
+          </div>
+
+          <div id="home-events-grid" class="grid-3">
+            <!-- Populated by js/main.js from js/events.js -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Why Choose Akash Travel -->
+      <section class="section-pad">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <span class="section-kicker">Why Choose Akash Travel</span>
+              <h2 class="section-title">Built in Ethiopia for Deeper Exploration</h2>
+              <p class="section-lead">
+                Every itinerary is field-tested by Ethiopian expedition leaders who know the trails, seasonal weather, and local communities firsthand.
+              </p>
+            </div>
+          </div>
+
+          <div class="pillar-grid">
+            <div class="pillar-item reveal">
+              <span class="pillar-number">01.</span>
+              <h3>Ethiopian-Led Guides</h3>
+              <p>
+                Travel alongside certified local naturalists, mountaineers, and historians who open authentic doors across every region.
+              </p>
+            </div>
+            <div class="pillar-item reveal">
+              <span class="pillar-number">02.</span>
+              <h3>Safety &amp; Expedition Care</h3>
+              <p>
+                Well-maintained 4x4 vehicles, licensed park scouts, tested camping equipment, and direct 24/7 WhatsApp support on the road.
+              </p>
+            </div>
+            <div class="pillar-item reveal">
+              <span class="pillar-number">03.</span>
+              <h3>Small-Group Camaraderie</h3>
+              <p>
+                Thoughtfully paced group sizes so you share campfires and summit sunrises with fellow travelers without feeling rushed.
+              </p>
+            </div>
+            <div class="pillar-item reveal">
+              <span class="pillar-number">04.</span>
+              <h3>Community-First Tourism</h3>
+              <p>
+                We partner directly with local eco-cooperatives, family lodges, mule handlers, and regional artisans across Ethiopia.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Previous Travelers' Experiences -->
+      <section class="section-pad section-subtle">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <span class="section-kicker">Previous Travelers' Experiences</span>
+              <h2 class="section-title">Captured on the Trail with Our Travelers</h2>
+              <p class="section-lead">
+                Moments from recent group treks, cultural city walks, and lakeside campfires shared by guests who explored Ethiopia with us.
+              </p>
+            </div>
+            <a href="gallery.html" class="btn btn-outline">Open Full Photo Gallery</a>
+          </div>
+
+          <div class="experiences-layout">
+            <a href="gallery.html" class="exp-feature-card image-frame reveal" data-fallback="Travelers Trekking in Ethiopia">
+              <img
+                src="src/assets/images/travelers_ethiopia_trek_1795945451713.jpg"
+                alt="Akash Travel group trekking along green Ethiopian highland cliffs with local guide"
+                referrerpolicy="no-referrer"
+                loading="lazy"
+              />
+              <div class="exp-overlay">
+                <h3>Highland Ridge Trekking</h3>
+                <p>Guided group trails across the Simien &amp; Rift escarpments</p>
+              </div>
+            </a>
+
+            <div class="exp-side-grid">
+              <a href="gallery.html" class="exp-side-card image-frame reveal" data-fallback="Harar Jugol Walled City">
+                <img
+                  src="src/assets/images/dest_harar_jugol_1795945452363.jpg"
+                  alt="Colorful streets and traditional woven baskets in Harar Jugol"
+                  referrerpolicy="no-referrer"
+                  loading="lazy"
+                />
+                <div class="exp-overlay">
+                  <h3>Harar Jugol Walks</h3>
+                  <p>Living heritage, woven art, and single-origin coffee</p>
+                </div>
+              </a>
+
+              <a href="gallery.html" class="exp-side-card image-frame reveal" data-fallback="Wenchi Crater Lake Canoes">
+                <img
+                  src="src/assets/images/dest_wenchi_crater_1795945451108.jpg"
+                  alt="Traditional wooden boats along Wenchi Crater Lake"
+                  referrerpolicy="no-referrer"
+                  loading="lazy"
+                />
+                <div class="exp-overlay">
+                  <h3>Crater Lake Crossings</h3>
+                  <p>Weekend canoe journeys to Wenchi’s island monastery</p>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Customer Testimonials -->
+      <section class="section-pad">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <span class="section-kicker">Traveler Stories</span>
+              <h2 class="section-title">What Past Adventurers Say</h2>
+            </div>
+          </div>
+
+          <div class="grid-3">
+            <blockquote class="testimonial-card reveal">
+              <p class="testimonial-quote">
+                “I wanted to trek the Simien Mountains safely as a solo traveler. Akash Travel matched me with a welcoming 7-person group, hot chef-prepared meals at 3,600 meters, and our guide Dawit spotted Gelada troops and Walia ibex on day two.”
+              </p>
+              <footer class="testimonial-author">
+                <div class="testimonial-name">Elena Rostova</div>
+                <div class="testimonial-meta">Berlin, Germany · Simien Roof of Africa Trek</div>
+              </footer>
+            </blockquote>
+
+            <blockquote class="testimonial-card reveal">
+              <p class="testimonial-quote">
+                “Booking our Wenchi Crater Lake weekend over WhatsApp took five minutes. Everything from the Addis pickup to the dugout canoe crossing and lakeside coffee ceremony ran smoothly and felt deeply respectful of local communities.”
+              </p>
+              <footer class="testimonial-author">
+                <div class="testimonial-name">Samuel &amp; Meron Tesfaye</div>
+                <div class="testimonial-meta">Addis Ababa, Ethiopia · Wenchi Weekend Escape</div>
+              </footer>
+            </blockquote>
+
+            <blockquote class="testimonial-card reveal">
+              <p class="testimonial-quote">
+                “Crossing the Danakil salt flats and watching sunrise at Dallol could easily feel daunting, but Akash’s 4x4 drivers and Afar guides handled hydration, permits, and desert camp comfort without missing a single detail.”
+              </p>
+              <footer class="testimonial-author">
+                <div class="testimonial-name">Marcus Vance</div>
+                <div class="testimonial-meta">Toronto, Canada · Danakil 4x4 Expedition</div>
+              </footer>
+            </blockquote>
+          </div>
+        </div>
+      </section>
+
+      <!-- Follow Us on Social Media -->
+      <section class="section-pad section-forest">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <span class="section-kicker">Follow Our Adventures</span>
+              <h2 class="section-title">Explore Ethiopia with Akash Travel</h2>
+              <p class="section-lead">
+                See our latest travel photos and videos, get live seat alerts for upcoming group trips, or message our team directly.
+              </p>
+            </div>
+          </div>
+
+          <div class="grid-4">
+            <a
+              href="https://www.instagram.com/akash.travel"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-card"
+            >
+              <div>
+                <div class="social-card-icon">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                  </svg>
+                </div>
+                <h3>Instagram</h3>
+                <p>See our latest travel photos and stories from every Ethiopian trail.</p>
+              </div>
+              <span class="social-card-handle">@akash.travel</span>
+            </a>
+
+            <a
+              href="https://www.tiktok.com/@akash_adventures"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-card"
+            >
+              <div>
+                <div class="social-card-icon">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5" />
+                  </svg>
+                </div>
+                <h3>TikTok</h3>
+                <p>Follow our adventures! Watch short trail reels and cultural highlights.</p>
+              </div>
+              <span class="social-card-handle">@akash_adventures</span>
+            </a>
+
+            <a
+              href="https://wa.me/251717213487"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-card"
+            >
+              <div>
+                <div class="social-card-icon">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+                  </svg>
+                </div>
+                <h3>WhatsApp Booking</h3>
+                <p>Explore Ethiopia with Akash Travel. Chat directly to reserve seats.</p>
+              </div>
+              <span class="social-card-handle">+251 71 721 3487</span>
+            </a>
+
+            <a
+              href="https://t.me/+251717213487"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-card"
+            >
+              <div>
+                <div class="social-card-icon">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M22 2L11 13" />
+                    <path d="M22 2l-7 20-4-9-9-4 20-7z" />
+                  </svg>
+                </div>
+                <h3>Telegram</h3>
+                <p>Message us on Telegram for upcoming group departures and itinerary PDFs.</p>
+              </div>
+              <span class="social-card-handle">+251 71 721 3487</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <a href="index.html" class="footer-brand">
+              <img src="assets/aistudio/Akash_logo_e54caa6b.jpg" alt="" class="brand-logo-img" />
+              <span>AKASH TRAVEL</span>
+            </a>
+            <p>
+              Discover Ethiopia. Experience Adventure. Local-led expeditions across Ethiopia’s highlands, historic cities, Rift Valley lakes, and volcanic deserts.
+            </p>
+            <div class="footer-social-row">
+              <a
+                href="https://www.instagram.com/akash.travel"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="footer-social-btn"
+                aria-label="Instagram"
+              >
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                </svg>
+              </a>
+              <a
+                href="https://www.tiktok.com/@akash_adventures"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="footer-social-btn"
+                aria-label="TikTok"
+              >
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5" />
+                </svg>
+              </a>
+              <a
+                href="https://wa.me/251717213487"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="footer-social-btn"
+                aria-label="WhatsApp"
+              >
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+                </svg>
+              </a>
+              <a
+                href="https://t.me/+251717213487"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="footer-social-btn"
+                aria-label="Telegram"
+              >
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 2L11 13" />
+                  <path d="M22 2l-7 20-4-9-9-4 20-7z" />
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="footer-col">
+            <h3>Explore</h3>
+            <ul class="footer-links">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="destinations.html">Destinations</a></li>
+              <li><a href="events.html">Upcoming Trips</a></li>
+              <li><a href="gallery.html">Travelers' Gallery</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3>Company</h3>
+            <ul class="footer-links">
+              <li><a href="about.html">About Akash Travel</a></li>
+              <li><a href="contact.html">Contact &amp; Inquiries</a></li>
+              <li><a href="https://wa.me/251717213487" target="_blank" rel="noopener noreferrer">WhatsApp Booking</a></li>
+              <li><a href="https://t.me/+251717213487" target="_blank" rel="noopener noreferrer">Telegram Booking</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3>Headquarters</h3>
+            <ul class="footer-links">
+              <li>Bole Sub-City, Addis Ababa, Ethiopia</li>
+              <li class="tabular-nums">WhatsApp / Telegram: +251 71 721 3487</li>
+              <li>Email: hello@akashtravel.et</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span>&copy; 2026 Akash Travel. All rights reserved.</span>
+          <span>Discover Ethiopia. Experience Adventure.</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Shared Booking Composer Modal -->
+    <div id="booking-modal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="bk-modal-title">
+      <div class="modal-dialog">
+        <div class="modal-header">
+          <div>
+            <h2 id="bk-modal-title">Reserve Your Adventure Seat</h2>
+            <p class="section-lead" style="margin-top: 4px; font-size: 0.9rem;">
+              Prepare your booking message and send it directly to Akash Travel on WhatsApp or Telegram.
+            </p>
+          </div>
+          <button type="button" id="booking-modal-close" class="modal-close" aria-label="Close booking window">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <line x1="18" y1="6" x2="6" y2="18" />
+              <line x1="6" y1="6" x2="18" y2="18" />
+            </svg>
+          </button>
+        </div>
+        <div class="modal-body">
+          <div class="field-group">
+            <label for="bk-event" class="field-label">Select Upcoming Trip Event *</label>
+            <select id="bk-event" class="select-input"></select>
+            <span id="bk-event-meta" class="field-hint"></span>
+          </div>
+
+          <div class="form-grid">
+            <div class="field-group">
+              <label for="bk-name" class="field-label">Your Full Name *</label>
+              <input type="text" id="bk-name" class="text-input" placeholder="e.g. Abebe Kebede" />
+              <span id="bk-name-error" class="field-error"></span>
+            </div>
+            <div class="field-group">
+              <label for="bk-seats" class="field-label">Seats Requested</label>
+              <input type="number" id="bk-seats" class="text-input" min="1" max="20" value="1" />
+            </div>
+          </div>
+
+          <div class="form-grid">
+            <div class="field-group">
+              <label for="bk-destination" class="field-label">Destination</label>
+              <input type="text" id="bk-destination" class="text-input input-readonly" readonly />
+            </div>
+            <div class="field-group">
+              <label for="bk-date" class="field-label">Event Travel Dates (Fixed)</label>
+              <input type="text" id="bk-date" class="text-input input-readonly tabular-nums" readonly />
+              <span class="field-hint">Scheduled by the Akash Travel event organizer.</span>
+            </div>
+          </div>
+
+          <label class="field-label" style="display: block; margin-bottom: 6px;">Generated Booking Message</label>
+          <pre id="bk-preview" class="message-preview"></pre>
+          <p class="booking-notice">
+            Clicking a button below opens WhatsApp or Telegram with this message pre-filled. Please tap <strong>Send</strong> inside the app so our team receives your request.
+          </p>
+
+          <div class="hero-actions">
+            <a id="bk-whatsapp-link" href="https://wa.me/251717213487" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+              Send via WhatsApp
+            </a>
+            <a id="bk-telegram-link" href="https://t.me/+251717213487" target="_blank" rel="noopener noreferrer" class="btn btn-telegram">
+              Send via Telegram
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Floating WhatsApp & Back-to-Top -->
+    <div class="floating-stack">
+      <button type="button" id="back-to-top" class="floating-btn back-to-top" aria-label="Back to top">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polyline points="18 15 12 9 6 15" />
+        </svg>
+      </button>
+      <a
+        href="https://wa.me/251717213487?text=Hello%20Akash%20Travel!%20I%20would%20like%20to%20book%20an%20Ethiopian%20trip."
+        target="_blank"
+        rel="noopener noreferrer"
+        class="floating-btn floating-whatsapp"
+        aria-label="Chat with Akash Travel on WhatsApp"
+      >
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+        </svg>
+        <span class="floating-whatsapp-label">WhatsApp</span>
+      </a>
+    </div>
+  </body>
+</html>

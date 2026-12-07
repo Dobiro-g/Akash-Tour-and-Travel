@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Arba Minch Twin Lakes Chamo and Abaya and Bridge of God landscape illustration">
+  <defs>
+    <linearGradient id="am-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E4635"/>
+      <stop offset="48%" stop-color="#457A62"/>
+      <stop offset="100%" stop-color="#F2B872"/>
+    </linearGradient>
+    <linearGradient id="am-water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#275D59"/>
+      <stop offset="55%" stop-color="#183F3C"/>
+      <stop offset="100%" stop-color="#0E2523"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#am-sky)"/>
+  <circle cx="400" cy="215" r="52" fill="#FFF0CF" opacity="0.9"/>
+  <circle cx="400" cy="215" r="95" fill="#FFF0CF" opacity="0.18"/>
+  <!-- Far Rift Valley escarpment -->
+  <path d="M0 285 L125 228 L255 256 L380 212 L520 250 L665 208 L800 245 L800 340 L0 340 Z" fill="#23483A"/>
+  <!-- Bridge of God dividing Lakes Abaya and Chamo -->
+  <path d="M0 322 Q210 278 400 315 T800 296 L800 362 L0 362 Z" fill="#173328"/>
+  <!-- Lake Chamo waters -->
+  <rect x="0" y="348" width="800" height="252" fill="url(#am-water)"/>
+  <!-- Sun reflection -->
+  <ellipse cx="400" cy="400" rx="68" ry="8" fill="#F5C98B" opacity="0.55"/>
+  <ellipse cx="400" cy="426" rx="46" ry="5" fill="#F5C98B" opacity="0.4"/>
+  <ellipse cx="400" cy="450" rx="28" ry="3.5" fill="#F5C98B" opacity="0.28"/>
+  <!-- Foreground forest silhouette of Nechisar -->
+  <path d="M0 512 Q180 460 350 515 L0 600 Z" fill="#0F211B"/>
+  <path d="M800 495 Q610 452 440 530 L800 600 Z" fill="#0D1C17"/>
+  <!-- Wooden boat silhouette -->
+  <path d="M238 468 L314 468 L302 481 L248 481 Z" fill="#0B1915"/>
+  <line x1="274" y1="468" x2="274" y2="448" stroke="#0B1915" stroke-width="2.5"/>
+</svg>

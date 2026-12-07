@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Ethiopian Great Rift Valley escarpment sunrise illustration">
+  <defs>
+    <linearGradient id="rv-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#132920"/>
+      <stop offset="45%" stop-color="#27503E"/>
+      <stop offset="85%" stop-color="#D95D24"/>
+      <stop offset="100%" stop-color="#F6BC73"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#rv-sky)"/>
+  <circle cx="235" cy="240" r="46" fill="#FFF1D0" opacity="0.92"/>
+  <path d="M0 330 L160 280 L310 318 L475 262 L645 305 L800 268 L800 600 L0 600 Z" fill="#1A372B"/>
+  <path d="M0 398 Q240 355 480 402 T800 385 L800 600 L0 600 Z" fill="#132A20"/>
+  <path d="M0 470 Q280 425 560 475 T800 455 L800 600 L0 600 Z" fill="#0B1913"/>
+  <path d="M420 395 C445 435 415 470 465 510 C500 538 485 565 515 600" fill="none" stroke="#F6BC73" stroke-width="4" opacity="0.48"/>
+</svg>

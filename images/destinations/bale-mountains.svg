@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Bale Mountains Sanetti Plateau and Harenna Forest landscape illustration">
+  <defs>
+    <linearGradient id="bale-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1A3A2C"/>
+      <stop offset="52%" stop-color="#2D5A43"/>
+      <stop offset="100%" stop-color="#E6A15C"/>
+    </linearGradient>
+    <linearGradient id="bale-mist" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F6E6D0" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#1B4332" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="bale-ridge-far" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#264D3B"/>
+      <stop offset="100%" stop-color="#183427"/>
+    </linearGradient>
+    <linearGradient id="bale-ridge-near" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#173225"/>
+      <stop offset="100%" stop-color="#0D1F17"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bale-sky)"/>
+  <circle cx="595" cy="185" r="56" fill="#FBE5C0" opacity="0.88"/>
+  <circle cx="595" cy="185" r="98" fill="#FBE5C0" opacity="0.16"/>
+  <path d="M0 320 L110 245 L210 282 L340 205 L465 268 L585 198 L705 255 L800 225 L800 600 L0 600 Z" fill="url(#bale-ridge-far)"/>
+  <rect x="0" y="290" width="800" height="120" fill="url(#bale-mist)"/>
+  <path d="M0 390 Q170 325 335 378 T640 340 L800 375 L800 600 L0 600 Z" fill="#1E4231"/>
+  <path d="M0 445 Q210 385 430 432 T800 410 L800 600 L0 600 Z" fill="url(#bale-ridge-near)"/>
+  <!-- Giant Lobelia silhouettes native to Bale Sanetti Plateau -->
+  <g fill="#0A1711">
+    <path d="M148 448 L154 358 L160 448 Z"/>
+    <ellipse cx="154" cy="396" rx="18" ry="8"/>
+    <ellipse cx="154" cy="384" rx="14" ry="7"/>
+    <ellipse cx="154" cy="372" rx="10" ry="6"/>
+    <path d="M645 456 L652 346 L659 456 Z"/>
+    <ellipse cx="652" cy="392" rx="22" ry="9"/>
+    <ellipse cx="652" cy="377" rx="16" ry="7"/>
+    <ellipse cx="652" cy="362" rx="11" ry="6"/>
+  </g>
+  <!-- Topographic contour accents -->
+  <path d="M40 508 Q250 470 460 505 T770 492" fill="none" stroke="#D95D24" stroke-width="1.5" opacity="0.45"/>
+  <path d="M0 542 Q220 506 470 538 T800 524" fill="none" stroke="#E8C59A" stroke-width="1" opacity="0.25"/>
+</svg>
